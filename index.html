@@ -9,11 +9,7 @@ body{
   font-family: Arial, sans-serif;
   text-align:center;
   overflow:hidden;
-
-  background-image:url("C:\Users\subha\OneDrive\Documents\My Data Sources\watch\back1.jpeg");
-  background-size:cover;
-  background-position:center;
-  background-attachment:fixed;
+  background-color:#ffe6f2;
 }
 
 .page{
@@ -33,7 +29,7 @@ body{
 }
 
 .overlay{
-  background:rgba(255,255,255,0.85);
+  background:rgba(255,255,255,0.9);
   padding:50px;
   border-radius:25px;
   box-shadow:0 0 30px rgba(0,0,0,0.3);
@@ -110,22 +106,22 @@ video, img{
 
 <!-- IMAGE PAGES -->
 <div class="page" id="page3">
-<img src="cat1.jpg">
+<img src="cat1.jpg.heic">
 <button class="nextBtn" onclick="nextPage(4)">Next 💕</button>
 </div>
 
 <div class="page" id="page4">
-<img src="cat2.jpg">
+<img src="cat2.jpg.heic">
 <button class="nextBtn" onclick="nextPage(5)">Next 💕</button>
 </div>
 
 <div class="page" id="page5">
-<img src="cat3.jpg">
+<img src="cat3.jpg.heic">
 <button class="nextBtn" onclick="nextPage(6)">Next 💕</button>
 </div>
 
 <div class="page" id="page6">
-<img src="cat5.jpg">
+<img src="cat4.jpg.heic">
 <button class="nextBtn" onclick="nextPage(7)">Next 💕</button>
 </div>
 
@@ -152,43 +148,16 @@ video, img{
 <button class="nextBtn" onclick="nextPage(11)">Next 💕</button>
 </div>
 
-<!-- EMOTIONAL QUOTE PAGE -->
+<!-- EMOTIONAL PAGE -->
 <div class="page" id="page11" style="background:black; color:white; padding:40px; overflow:auto;">
 <h2 style="max-width:800px;">
 I can build a thousand reasons to walk away… 💭💔<br><br>
-
 A thousand walls to guard my fragile heart… 🧱🥀<br><br>
-
 A thousand excuses to pretend I never needed you… 😢<br><br>
-
-But the truth?  
-Every broken piece of me still runs back to you… every single time. 💔✨<br><br>
-
-Maybe we were never meant to last forever… 🌙🥀  
-Maybe destiny wrote a different ending for us…<br><br>
-
-But the days I had with you?  
-Those were my golden days… 🌅💛  
-My safest place… 🤍  
-My purest love… 💞<br><br>
-
-From 17 to 23…  
-You didn’t just love me…  
-You shaped me…  
-You grew me…  
-You made me stronger, wiser, softer… 🐺❤️<br><br>
-
-You were my home. 🏡  
-You were my lesson. 📖  
-You were my growth. 🌱<br><br>
-
-No matter where life takes us…  
-A part of my soul will always whisper your name… 🌙✨<br><br>
-
-I may move forward…  
-I may smile again… 😊  
-But I will always love you in a way time can never erase… ⏳❤️<br><br>
-
+But the truth? Every broken piece of me still runs back to you… every single time. 💔✨<br><br>
+Maybe we were never meant to last forever… 🌙🥀<br><br>
+But the days I had with you? Those were my golden days… 🌅💛<br><br>
+From 17 to 23… You shaped me… You grew me… You made me stronger… 🐺❤️<br><br>
 My wolf… forever and always… 🐺❤️🔥
 </h2>
 
@@ -213,7 +182,6 @@ function nextPage(pageNumber){
   document.getElementById("page"+pageNumber).classList.add("active");
 }
 
-/* Smart moving NO button */
 const noBtn = document.getElementById("noBtn");
 
 document.addEventListener("mousemove", function(e){
