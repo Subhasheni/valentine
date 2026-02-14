@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine Journey 💖</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  text-align:center;
+  overflow:hidden;
+
+  background-image:url("C:\Users\subha\OneDrive\Documents\My Data Sources\watch\back1.jpeg");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+}
+
+.page{
+  display:none;
+  height:100vh;
+  width:100%;
+  position:absolute;
+  top:0;
+  left:0;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.active{
+  display:flex;
+}
+
+.overlay{
+  background:rgba(255,255,255,0.85);
+  padding:50px;
+  border-radius:25px;
+  box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+button{
+  padding:15px 30px;
+  font-size:20px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  margin:20px;
+  transition:0.3s;
+}
+
+.buttons{
+  width:500px;
+  display:flex;
+  justify-content:space-between;
+  position:relative;
+}
+
+#yesBtn{
+  background:#ff3399;
+  color:white;
+}
+
+#noBtn{
+  background:grey;
+  color:white;
+  position:relative;
+}
+
+.heartBtn{
+  font-size:40px;
+  background:red;
+  color:white;
+  border-radius:50%;
+  width:160px;
+  height:160px;
+}
+
+.nextBtn{
+  background:#ff3399;
+  color:white;
+}
+
+video, img{
+  max-width:80%;
+  border-radius:20px;
+  margin:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <div class="overlay">
+    <h1>Will You Be My Valentine? 💖🍫🌹🍬</h1>
+
+    <div class="buttons">
+      <button id="yesBtn" onclick="nextPage(2)">YES 💕</button>
+      <button id="noBtn">NO 😜</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+<button class="heartBtn" onclick="nextPage(3)">❤️ TOUCH ❤️</button>
+</div>
+
+<!-- IMAGE PAGES -->
+<div class="page" id="page3">
+<img src="cat1.jpg">
+<button class="nextBtn" onclick="nextPage(4)">Next 💕</button>
+</div>
+
+<div class="page" id="page4">
+<img src="cat2.jpg">
+<button class="nextBtn" onclick="nextPage(5)">Next 💕</button>
+</div>
+
+<div class="page" id="page5">
+<img src="cat3.jpg">
+<button class="nextBtn" onclick="nextPage(6)">Next 💕</button>
+</div>
+
+<div class="page" id="page6">
+<img src="cat5.jpg">
+<button class="nextBtn" onclick="nextPage(7)">Next 💕</button>
+</div>
+
+<!-- VIDEOS -->
+<div class="page" id="page7">
+<h2>Our Beautiful Start 💖✨</h2>
+<video controls src="v1.mp4"></video>
+<button class="nextBtn" onclick="nextPage(8)">Next 💕</button>
+</div>
+
+<div class="page" id="page8">
+<h2>Coming Back Again & Again ❤️</h2>
+<video controls src="v2.mp4"></video>
+<button class="nextBtn" onclick="nextPage(9)">Next 💕</button>
+</div>
+
+<div class="page" id="page9">
+<video controls src="v3.mp4"></video>
+<button class="nextBtn" onclick="nextPage(10)">Next 💕</button>
+</div>
+
+<div class="page" id="page10">
+<video controls src="v4.mp4"></video>
+<button class="nextBtn" onclick="nextPage(11)">Next 💕</button>
+</div>
+
+<!-- EMOTIONAL QUOTE PAGE -->
+<div class="page" id="page11" style="background:black; color:white; padding:40px; overflow:auto;">
+<h2 style="max-width:800px;">
+I can build a thousand reasons to walk away… 💭💔<br><br>
+
+A thousand walls to guard my fragile heart… 🧱🥀<br><br>
+
+A thousand excuses to pretend I never needed you… 😢<br><br>
+
+But the truth?  
+Every broken piece of me still runs back to you… every single time. 💔✨<br><br>
+
+Maybe we were never meant to last forever… 🌙🥀  
+Maybe destiny wrote a different ending for us…<br><br>
+
+But the days I had with you?  
+Those were my golden days… 🌅💛  
+My safest place… 🤍  
+My purest love… 💞<br><br>
+
+From 17 to 23…  
+You didn’t just love me…  
+You shaped me…  
+You grew me…  
+You made me stronger, wiser, softer… 🐺❤️<br><br>
+
+You were my home. 🏡  
+You were my lesson. 📖  
+You were my growth. 🌱<br><br>
+
+No matter where life takes us…  
+A part of my soul will always whisper your name… 🌙✨<br><br>
+
+I may move forward…  
+I may smile again… 😊  
+But I will always love you in a way time can never erase… ⏳❤️<br><br>
+
+My wolf… forever and always… 🐺❤️🔥
+</h2>
+
+<button class="nextBtn" onclick="nextPage(12)">Next 💕</button>
+</div>
+
+<!-- VIDEO 5 -->
+<div class="page" id="page12">
+<video controls src="v5.mp4"></video>
+<button class="nextBtn" onclick="nextPage(13)">Next 💕</button>
+</div>
+
+<!-- FINAL PAGE -->
+<div class="page" id="page13" style="background:#ffcccc;">
+<h1 style="font-size:50px;">Happy Valentine My Love ❤️🌹</h1>
+</div>
+
+<script>
+
+function nextPage(pageNumber){
+  document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+  document.getElementById("page"+pageNumber).classList.add("active");
+}
+
+/* Smart moving NO button */
+const noBtn = document.getElementById("noBtn");
+
+document.addEventListener("mousemove", function(e){
+  const rect = noBtn.getBoundingClientRect();
+  const distance = Math.hypot(
+    e.clientX - (rect.left + rect.width/2),
+    e.clientY - (rect.top + rect.height/2)
+  );
+
+  if(distance < 120){
+    const x = Math.random()*400 - 200;
+    const y = Math.random()*200 - 100;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+  }
+});
+
+</script>
+
+</body>
+</html>
